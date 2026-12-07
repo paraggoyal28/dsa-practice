@@ -32,4 +32,4 @@ Solutions  for problems in codeforces, cses, codechef, leetcode, other coding pl
 28. Reverse the words in a string - https://leetcode.com/problems/reverse-words-in-a-string/description/?envType=study-plan-v2&envId=top-interview-150
 29. https://leetcode.com/problems/surrounded-regions/?envType=study-plan-v2&envId=top-interview-150
 30. https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/?envType=study-plan-v2&envId=top-interview-150
-31. 
+31. https://leetcode.com/problems/count-complete-tree-nodes/description/?envType=study-plan-v2&envId=top-interview-150
