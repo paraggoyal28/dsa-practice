@@ -31,3 +31,5 @@ Solutions  for problems in codeforces, cses, codechef, leetcode, other coding pl
 27. Merge Sorted WIthout Extra Space - https://leetcode.com/problems/merge-sorted-array/description/?envType=study-plan-v2&envId=top-interview-150
 28. Reverse the words in a string - https://leetcode.com/problems/reverse-words-in-a-string/description/?envType=study-plan-v2&envId=top-interview-150
 29. https://leetcode.com/problems/surrounded-regions/?envType=study-plan-v2&envId=top-interview-150
+30. https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/?envType=study-plan-v2&envId=top-interview-150
+31. 
