@@ -33,3 +33,8 @@ Solutions  for problems in codeforces, cses, codechef, leetcode, other coding pl
 29. https://leetcode.com/problems/surrounded-regions/?envType=study-plan-v2&envId=top-interview-150
 30. https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/?envType=study-plan-v2&envId=top-interview-150
 31. https://leetcode.com/problems/count-complete-tree-nodes/description/?envType=study-plan-v2&envId=top-interview-150
+32. Copy List with Random Pointer
+https://leetcode.com/problems/copy-list-with-random-pointer/description/?envType=study-plan-v2&envId=top-interview-150
+33. https://leetcode.com/problems/search-in-rotated-sorted-array/description/?envType=study-plan-v2&envId=top-interview-150
+Search in Rotated Sorted Array
+34. 
