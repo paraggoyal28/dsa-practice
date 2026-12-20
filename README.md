@@ -43,3 +43,5 @@ Search in Rotated Sorted Array
 37. http://leetcode.com/problems/merge-k-sorted-lists/description/?envType=study-plan-v2&envId=top-interview-150
 38. StrStr
  https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/?envType=study-plan-v2&envId=top-interview-150
+39. Rotate List https://leetcode.com/problems/rotate-list/?envType=study-plan-v2&envId=top-interview-150
+40. 
